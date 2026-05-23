@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hi there I'm Varshini👋
+BTech CSE (AI/ML) Student · Learning AI/ML & Full Stack Development
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/varshini-soogoori-422058364/)
+[![Gmail](https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail)](mailto:varshini.soogoor@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)](https://github.com/Varshini-1812)
+
+
+
+
 
 <!--
 **Varshini-1812/Varshini-1812** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

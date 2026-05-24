@@ -85,12 +85,15 @@ Currently:
 ---
 ## 🔨 Projects
 
-### 🛡️ InternGuard — AI-Powered Internship & Job Safety Platform
+### 🛡️ ScamSentinel-AI — AI-Powered Internship & Job Safety Platform
 
 Built during **HackSpireX – HAVANA 2026**
 
-🔗 Project Link:  
+Project Link:  
 https://lnkd.in/gucJbMmh
+
+Source Code:
+https://github.com/Varshini-1812/ScamSentinel-AI
 
 #### Features
 - Analyze job offers, PDFs, and URLs
